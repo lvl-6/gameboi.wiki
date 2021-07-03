@@ -9,3 +9,6 @@ This is a non-exhaustive list of some of the less obvious things I plan on doing
 
 ## Fix Potential Issues
 * Have a good look at the __eq__ and __hash__ functions of the Session class and make sure it's all good.
+
+## Other Cleanup
+* Either find a specific use for GameList or remove it and replace with a simple list at some point.
