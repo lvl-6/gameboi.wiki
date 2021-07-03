@@ -12,3 +12,6 @@ This is a non-exhaustive list of some of the less obvious things I plan on doing
 
 ## Other Cleanup
 * Either find a specific use for GameList or remove it and replace with a simple list at some point.
+
+## Documentation
+* Set up an automatic documentation system for the database.
